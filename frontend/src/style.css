@@ -1,0 +1,358 @@
+:root {
+  /* 医疗临床工作站视觉令牌（对标确认版精简医疗青绿风格） */
+  --teal-dark: #095d63;
+  --teal-main: #0b7278;
+  --teal-hover: #0e868d;
+  --teal-soft: #e7f4f5;
+  --teal-border: #8bc3c7;
+
+  --panel-head: #d9e4ee;
+  --panel-head-text: #22384c;
+  --page-bg: #eef2f6;
+  --card-bg: #ffffff;
+  --subtle-bg: #f5f8fb;
+
+  --border: #ccd7e2;
+  --border-light: #e3eaf1;
+
+  --text-main: #1f2d3d;
+  --text-sub: #5c6f82;
+  --text-muted: #8a9bad;
+
+  --danger: #cf2e2e;
+  --danger-bg: #fdeeee;
+  --danger-border: #f4bebe;
+  --warning: #b86600;
+  --warning-bg: #fff5e6;
+  --warning-border: #f5d399;
+  --success: #167a48;
+  --success-bg: #e8f7ef;
+  --success-border: #a8dfc1;
+
+  --font: "Microsoft YaHei", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: Consolas, "Cascadia Code", ui-monospace, monospace;
+
+  /* Element Plus 主题覆写：深医疗青 + 干练小圆角 */
+  --el-color-primary: #0b7278;
+  --el-color-primary-light-3: #2a9096;
+  --el-color-primary-light-5: #5cb0b5;
+  --el-color-primary-light-7: #96ced1;
+  --el-color-primary-light-8: #c2e3e5;
+  --el-color-primary-light-9: #e7f4f5;
+  --el-color-primary-dark-2: #095d63;
+  --el-color-danger: #cf2e2e;
+  --el-color-warning: #b86600;
+  --el-color-success: #167a48;
+  --el-border-color: #c5d2de;
+  --el-border-color-light: #dbe4ed;
+  --el-border-color-lighter: #e8eef4;
+  --el-border-radius-base: 3px;
+  --el-text-color-primary: #1f2d3d;
+  --el-text-color-regular: #2c3e50;
+  --el-text-color-secondary: #5c6f82;
+  --el-fill-color-light: #f1f5f9;
+  --el-font-family: var(--font);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text-main);
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px 20px 28px;
+}
+
+/* 经典浅灰蓝栏头医疗面板 */
+.med-panel {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.med-panel-head {
+  min-height: 34px;
+  background: var(--panel-head);
+  border-bottom: 1px solid var(--border);
+  padding: 4px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--panel-head-text);
+  flex-wrap: wrap;
+}
+
+.med-strip {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+
+/* 页签式模板切换条 */
+.med-subtabs {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 10px;
+  padding-top: 2px;
+  overflow-x: auto;
+}
+
+.med-subtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-family: var(--font);
+  color: var(--text-sub);
+  background: #e3ebf2;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.med-subtab:hover {
+  color: var(--teal-dark);
+}
+
+.med-subtab.active {
+  background: #ffffff;
+  color: var(--teal-dark);
+  font-weight: 600;
+  position: relative;
+  top: 1px;
+  padding-bottom: 7px;
+  border-top: 2px solid var(--teal-main);
+}
+
+/* 浅青描边次要按钮 */
+.btn-teal-outline {
+  --el-button-bg-color: #f2f9f9;
+  --el-button-border-color: #8bc3c7;
+  --el-button-text-color: #095d63;
+  --el-button-hover-bg-color: #dff1f2;
+  --el-button-hover-border-color: #0b7278;
+  --el-button-hover-text-color: #095d63;
+}
+
+/* 统一标签样式 */
+.v-new-badge {
+  display: inline-block;
+  padding: 0 5px;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  border-radius: 2px;
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+.ver-tag {
+  display: inline-block;
+  padding: 0 5px;
+  font-size: 11px;
+  line-height: 16px;
+  border-radius: 2px;
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  border: 1px solid #b5dadc;
+}
+
+.v1-uncollected-tag {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 11.5px;
+  color: #7b8c9d;
+  background: #f3f6f9;
+  border: 1px dashed #c8d3de;
+  border-radius: 2px;
+}
+
+.med-tag {
+  display: inline-block;
+  padding: 1px 7px;
+  font-size: 11.5px;
+  border-radius: 2px;
+  margin: 2px 4px 2px 0;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.med-tag.is-danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+
+.med-tag.is-warning {
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 1px solid var(--warning-border);
+}
+
+.med-tag.is-ok {
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+}
+
+/* 代码块 */
+.code-viewer {
+  background: #1d2935;
+  color: #dbe7f3;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  padding: 12px 14px;
+  border-radius: 2px;
+  overflow: auto;
+  margin: 0;
+  white-space: pre;
+}
+
+/* AI 临床报告 */
+.md-report {
+  line-height: 1.7;
+  color: var(--text-main);
+  font-size: 13px;
+}
+
+.md-report h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+.md-report h4 {
+  margin: 14px 0 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--panel-head-text);
+  border-left: 3px solid var(--teal-main);
+  padding-left: 7px;
+}
+
+.md-report p {
+  margin: 5px 0;
+}
+
+.md-report ul,
+.md-report ol {
+  margin: 5px 0 10px;
+  padding-left: 20px;
+}
+
+.md-report li {
+  margin-bottom: 4px;
+}
+
+.md-report code {
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  padding: 1px 5px;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* Element Plus 医疗工作站风格全局精调 */
+.el-dialog {
+  border-radius: 4px !important;
+  overflow: hidden;
+  border: 1px solid #9db3c4 !important;
+  box-shadow: 0 12px 32px rgba(10, 40, 50, 0.24) !important;
+}
+
+.el-dialog__header {
+  padding: 10px 16px !important;
+  margin-right: 0 !important;
+  background: linear-gradient(90deg, #096268, #0d7a80);
+}
+
+.el-dialog__title {
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+}
+
+.el-dialog__headerbtn {
+  top: 8px !important;
+  height: 28px !important;
+  width: 28px !important;
+}
+
+.el-dialog__headerbtn .el-dialog__close {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.el-dialog__body {
+  padding: 14px 16px !important;
+}
+
+.el-dialog__footer {
+  padding: 10px 16px !important;
+  background: #f5f8fb;
+  border-top: 1px solid var(--border);
+}
+
+.el-drawer__header {
+  margin-bottom: 0 !important;
+  padding: 12px 16px !important;
+  background: var(--panel-head);
+  border-bottom: 1px solid var(--border);
+  color: var(--panel-head-text) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.el-drawer__body {
+  padding: 14px 16px !important;
+}
+
+.el-table {
+  --el-table-header-bg-color: #f1f5f9;
+  --el-table-header-text-color: #334a5e;
+  --el-table-row-hover-bg-color: #edf7f8;
+  --el-table-border-color: #e5ecf2;
+  font-size: 12.5px;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 600;
+  padding: 7px 0;
+}
+
+.el-table td.el-table__cell {
+  padding: 7px 0;
+}
+
+.el-button {
+  border-radius: 3px !important;
+}

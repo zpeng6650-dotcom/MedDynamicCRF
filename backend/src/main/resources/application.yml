@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: med-dynamic-crf
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://127.0.0.1:27017/med_dynamic_crf}
+      auto-index-creation: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: Asia/Shanghai
+
+medcrf:
+  ai:
+    default-base-url: ${AI_BASE_URL:https://api.deepseek.com/v1}
+    default-model: ${AI_MODEL:deepseek-chat}
+    api-key: ${AI_API_KEY:}
+    timeout-seconds: 12
+
+logging:
+  level:
+    com.medcrf: INFO
+    org.springframework.data.mongodb.core.MongoTemplate: WARN
