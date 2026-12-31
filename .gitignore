@@ -31,3 +31,9 @@ Thumbs.db
 *.log
 logs/
 scripts/.run-pids.json
+
+# Local private submission reports & raw reference files
+report_local/
+*期末汇报PPT-科研手稿版*.pptx
+NEON_EXECUTION_PLAN.md
+健康管理学会CRF表-V2.pdf
